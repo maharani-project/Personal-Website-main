@@ -24,8 +24,8 @@ export default function Projects() {
 					<p className="text-sm text-zinc-500 dark:text-zinc-300 leading-relaxed">
 						MbetaRO Fashion adalah aplikasi berbasis web yang dirancang untuk mengelola toko fashion online.
 						Aplikasi ini dibuat menggunakan PHP Native, MySQL, HTML, CSS (Bootstrap), dan JavaScript.
-						Memiliki fitur login admin, manajemen produk, transaksi penjualan, dan laporan data toko.
-						Proyek ini dikembangkan untuk memenuhi tugas akhir mata kuliah Interaksi Manusia dan Komputer.
+						Memiliki fitur login admin,kasir, dan pengguna, manajemen produk, transaksi penjualan, dan laporan data toko.
+						Proyek ini dikembangkan untuk memenuhi tugas akhir mata kuliah Pemrograman Berbasis Web.
 					</p>
 					<div className="flex items-center gap-x-2.5 mt-2">
 						<span className="px-2 py-1 bg-zinc-200 dark:bg-zinc-800 rounded-sm text-zinc-500 dark:text-zinc-300 text-xs">
